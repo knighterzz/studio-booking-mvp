@@ -214,7 +214,7 @@ export function BookingPage() {
                     <option value="">Pilih jam tersedia</option>
                     {hourlyAvailability.filter((slot) => slot.available).map((slot) => (
                       <option key={slot.hour} value={slot.hour}>
-                        {formatHour(slot.hour)}–{formatHour(slot.hour + durationHours)}
+                        {formatHour(slot.hour)}
                       </option>
                     ))}
                   </select>
@@ -254,7 +254,7 @@ export function BookingPage() {
                     }}
                     type="button"
                   >
-                    {formatHour(slot.hour)}–{formatHour(slot.hour + 1)}
+                    {String(slot.hour).padStart(2, '0')}
                   </button>
                 ))}
               </div>
