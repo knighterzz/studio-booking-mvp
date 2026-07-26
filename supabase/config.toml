@@ -1,0 +1,7 @@
+project_id = "studio-booking-mvp"
+
+[functions.whatsapp-webhook]
+verify_jwt = false
+
+[functions.booking-notification]
+verify_jwt = false
